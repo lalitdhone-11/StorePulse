@@ -4,6 +4,24 @@ A web app where users can rate stores from 1 to 5. Built for the FullStack Inter
 
 There is one login page for everyone. After login, the user sees different pages depending on their role: System Administrator, Normal User or Store Owner.
 
+## Screenshots
+
+Login page
+
+![Login](screenshots/login.png)
+
+Admin dashboard
+
+![Admin dashboard](screenshots/admin-dashboard.png)
+
+Users list with filters and sorting
+
+![Admin users](screenshots/admin-users.png)
+
+Stores list with average ratings
+
+![Admin stores](screenshots/admin-stores.png)
+
 ## Tech stack
 
 - Frontend: React (Vite), React Router
